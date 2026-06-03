@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="join array"></p>
+    <p id="before pop"></p>
+    <p id="after pop"></p>
+    <script>    
+        var sports= ["cricket","soccer","basket-ball"]
+        document.getElementById ("join array").innerHTML= sports.join ("*");
+        document.getElementById ("before pop").innerHTML= sports;
+        sports.pop()
+    
+        document.getElementById ("after pop").innerHTML= sports;
+     
+
+    </script>
+
+</body>
+</html>
